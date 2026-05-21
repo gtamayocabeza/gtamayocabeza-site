@@ -1,0 +1,30 @@
+project:
+  type: website
+  output-dir: "docs"
+
+website:
+  title: "Guillermo Tamayo-Cabeza, PhD"
+  description: "Bio-statistical Consulting & Data Analytics"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: services.qmd
+        text: Services
+      - href: portfolio.qmd
+        text: Portfolio & Blog
+    right:
+      - href: contact.qmd
+        text: Contact
+      - icon: linkedin
+        href: https://linkedin.com/in/YOUR_LINKEDIN
+      - icon: book
+        href: https://scholar.google.com/YOUR_SCHOLAR
+
+format:
+  html:
+    theme: cosmo # Minimalist, clean, and professional
+    css: styles.css
+    toc: true
+    code-fold: true # Allows clients to expand/collapse your R code
+    
